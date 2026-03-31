@@ -1,0 +1,25 @@
+{
+    "DockerRun.DisableDockerrc": true,
+    "DockerRun.Containers": [
+        "149dc703ba72",
+        "b02a534405bb",
+        "5fd589f2466f",
+        "975f0c0f501d",
+        "0e698d16e0bf",
+        "0215cdf04a0b",
+        "6a3e6087eb16",
+        "94d87ce534e2",
+        "8e8f400e911f",
+        "92815d64d87a",
+        "66a663c7f0db",
+        "4497d831a3f4",
+        "87aa8d499190",
+        "c701ede4f14f",
+        "d738e7d901d0",
+        "ac6bc542f261",
+        "25ad09ecfc7a",
+        "53bcd7eb19df",
+        "7cfc297a1648",
+        "bb291552bf6c"
+    ]
+}
